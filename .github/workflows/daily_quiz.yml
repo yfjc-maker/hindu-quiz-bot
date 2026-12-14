@@ -40,12 +40,12 @@ jobs:
           git commit -m "Quiz slides $(date -u +%F)" || echo "Nothing to commit"
           git push
 
-#      - name: Wait for raw.githubusercontent.com to serve the new files
-#        run: sleep 45
+      - name: Wait for raw.githubusercontent.com to serve the new files
+        run: sleep 45
 
-#      - name: Post to Instagram and Facebook
-#        env:
-#          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-#          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-#          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-#        run: python quiz_bot.py post
+      - name: Post to Instagram and Facebook
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python quiz_bot.py post
