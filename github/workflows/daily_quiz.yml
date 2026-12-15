@@ -16,8 +16,11 @@ concurrency:
 jobs:
   quiz:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -39,8 +42,15 @@ jobs:
           git config user.name "quiz-bot"
           git config user.email "quiz-bot@users.noreply.github.com"
           git add public_images
-          git commit -m "Daily GK Dose slides $(date -u +%F)" || echo "Nothing to commit"
-          git push
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily GK Dose slides $(date -u +%F)"
+          else
+            echo "Nothing to commit"
+          fi
+
+          git pull --rebase origin main
+          git push origin main
 
       - name: Wait for GitHub raw images to become available
         run: sleep 45
@@ -52,5 +62,3 @@ jobs:
         run: python quiz_bot.py post
 
       # Facebook publishing is intentionally disabled for now.
-      # To restore later, re-enable the Facebook function/call in quiz_bot.py
-      # and add FB_PAGE_ID / FB_PAGE_TOKEN environment variables here.
