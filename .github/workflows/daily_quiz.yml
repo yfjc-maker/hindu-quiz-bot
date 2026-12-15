@@ -36,6 +36,10 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Generate quiz slides from today's user-supplied JSON
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_IMAGE_MODEL: gpt-image-2.5-flare
+          OPENAI_IMAGE_QUALITY: medium
         run: python quiz_bot.py generate
 
       - name: Commit slides for public Instagram image URLs
