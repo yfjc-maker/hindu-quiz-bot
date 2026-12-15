@@ -12,39 +12,10 @@
       "explanation": "The India–Bangladesh Ganga Water Treaty was signed in 1996.",
       "visual_source": {
         "question_number": 1,
-        "search_queries": [
-          "Farakka Barrage",
-          "Ganges River India",
-          "Ganga River barrage",
-          "India Bangladesh Ganges river"
-        ],
-        "google_images_search_links": [
-          {
-            "query": "Farakka Barrage",
-            "url": "https://www.google.com/search?tbm=isch&q=Farakka+Barrage"
-          },
-          {
-            "query": "Ganges River India",
-            "url": "https://www.google.com/search?tbm=isch&q=Ganges+River+India"
-          },
-          {
-            "query": "Ganga River barrage",
-            "url": "https://www.google.com/search?tbm=isch&q=Ganga+River+barrage"
-          },
-          {
-            "query": "India Bangladesh Ganges river",
-            "url": "https://www.google.com/search?tbm=isch&q=India+Bangladesh+Ganges+river"
-          }
-        ],
-        "relevance_score": 0.602,
-        "commons_title": "File:Highway on Farakka Barrage, a barrage in Farakka, West Bengal 01.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_01.jpg",
-        "original_file_url": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_01.jpg",
-        "artist": "Pinakpani",
-        "credit": "Own work",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Road on Farakka Barrage across the Padma river located in Farakka, Murshidabad district"
+        "source_type": "AI-generated",
+        "status": "generation_failed",
+        "error": "OpenAI Images API HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+        "model": "gpt-image-2.5-flare"
       }
     },
     {
@@ -59,34 +30,10 @@
       "explanation": "The Farakka Barrage is located in West Bengal.",
       "visual_source": {
         "question_number": 2,
-        "search_queries": [
-          "Farakka Barrage",
-          "Farakka Dam Ganges",
-          "Farakka Barrage river"
-        ],
-        "google_images_search_links": [
-          {
-            "query": "Farakka Barrage",
-            "url": "https://www.google.com/search?tbm=isch&q=Farakka+Barrage"
-          },
-          {
-            "query": "Farakka Dam Ganges",
-            "url": "https://www.google.com/search?tbm=isch&q=Farakka+Dam+Ganges"
-          },
-          {
-            "query": "Farakka Barrage river",
-            "url": "https://www.google.com/search?tbm=isch&q=Farakka+Barrage+river"
-          }
-        ],
-        "relevance_score": 0.666,
-        "commons_title": "File:Highway on Farakka Barrage, a barrage in Farakka, West Bengal 02.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_02.jpg",
-        "original_file_url": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_02.jpg",
-        "artist": "Pinakpani",
-        "credit": "Own work",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "description": "Road on Farakka Barrage across the Padma river located in Farakka, Murshidabad district"
+        "source_type": "AI-generated",
+        "status": "generation_failed",
+        "error": "OpenAI Images API HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+        "model": "gpt-image-2.5-flare"
       }
     },
     {
@@ -101,34 +48,10 @@
       "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments.",
       "visual_source": {
         "question_number": 3,
-        "search_queries": [
-          "Parliament of India building",
-          "Constitution of India book",
-          "Indian Parliament Lok Sabha"
-        ],
-        "relevance_score": 0.631,
-        "commons_title": "File:Inside view of Lok Sabha chamber in New Parliament building.jpg",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
-        "original_file_url": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
-        "artist": "Ministry of Parliamentary Affairs",
-        "credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Parliamentary Affairs, Government of India under the ID 132690 . ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . العربية ∙ বাংলা ∙ Deutsch ∙ English ∙ हिन्दी ∙ 日本語 ∙ македонски ∙ മലയാളം ∙ polski ∙ தமிழ் ∙ ತುಳು ∙ 中文 ∙ 中文（简体） ∙ 中文（繁體） ∙ +/−",
-        "license": "GODL-India",
-        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "description": "Glimpses of the new Parliament Building, in New Delhi",
-        "google_images_search_links": [
-          {
-            "query": "Parliament of India building",
-            "url": "https://www.google.com/search?tbm=isch&q=Parliament+of+India+building"
-          },
-          {
-            "query": "Constitution of India book",
-            "url": "https://www.google.com/search?tbm=isch&q=Constitution+of+India+book"
-          },
-          {
-            "query": "Indian Parliament Lok Sabha",
-            "url": "https://www.google.com/search?tbm=isch&q=Indian+Parliament+Lok+Sabha"
-          }
-        ]
+        "source_type": "AI-generated",
+        "status": "generation_failed",
+        "error": "OpenAI Images API HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n    \"param\": null,\n    \"code\": \"credit_balance_exhausted\"\n  }\n}",
+        "model": "gpt-image-2.5-flare"
       }
     }
   ],
