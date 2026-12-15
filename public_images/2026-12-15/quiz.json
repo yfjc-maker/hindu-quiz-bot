@@ -76,32 +76,18 @@
       ],
       "answer_index": 3,
       "explanation": "The answer key supplied with this quiz gives the repo rate as 6%."
-    },
-    {
-      "q": "What are the natural hosts of the Nipah virus?",
-      "options": [
-        "Mosquitoes",
-        "Fruit Bats",
-        "Dogs",
-        "Fish"
-      ],
-      "answer_index": 1,
-      "explanation": "Fruit bats of the Pteropus genus are natural hosts of the Nipah virus."
     }
   ],
-  "caption": "🧠 Daily GK Dose – Today's Quiz! Share your answers.",
-  "hashtags": [
-    "#DailyGK",
-    "#TeluguQuiz",
-    "#CurrentAffairs",
-    "#GK"
-  ],
+  "content_type": "Daily Quiz",
+  "topic": "General Knowledge",
+  "exams": [],
   "batches": [
     {
       "part": 1,
       "question_start": 1,
-      "question_end": 8,
+      "question_end": 7,
       "slides": [
+        "part01_cover.jpg",
         "part01_q001.jpg",
         "part01_q002.jpg",
         "part01_q003.jpg",
@@ -109,8 +95,7 @@
         "part01_q005.jpg",
         "part01_q006.jpg",
         "part01_q007.jpg",
-        "part01_q008.jpg",
-        "part01_cta.jpg"
+        "part01_answers.jpg"
       ]
     }
   ],
