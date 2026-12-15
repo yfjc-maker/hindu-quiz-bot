@@ -1,103 +1,96 @@
-
 {
   "questions": [
     {
-      "q": "India recently concluded CEPA negotiations with which country?",
+      "q": "In which year was the Ganga Water Treaty signed between India and Bangladesh?",
       "options": [
-        "Australia",
-        "Canada",
-        "Japan",
-        "France"
-      ],
-      "answer_index": 1,
-      "explanation": "India and Canada concluded CEPA negotiations on 12 December 2026."
-    },
-    {
-      "q": "The 2026 G20 Leaders' Summit mentioned in today's news is being held in which city?",
-      "options": [
-        "New Delhi",
-        "Rio de Janeiro",
-        "Miami",
-        "Rome"
+        "1972",
+        "1985",
+        "1996",
+        "2001"
       ],
       "answer_index": 2,
-      "explanation": "The summit is being held in Miami on 14-15 December."
+      "explanation": "The India–Bangladesh Ganga Water Treaty was signed in 1996."
     },
     {
-      "q": "Article 21 of the Indian Constitution deals with:",
+      "q": "In which state is the Farakka Barrage located?",
       "options": [
-        "Right to Equality",
-        "Right to Life and Personal Liberty",
-        "Freedom of Religion",
-        "Right to Constitutional Remedies"
+        "Bihar",
+        "West Bengal",
+        "Assam",
+        "Uttar Pradesh"
       ],
       "answer_index": 1,
-      "explanation": "Article 21 protects life and personal liberty."
+      "explanation": "The Farakka Barrage is located in West Bengal."
     },
     {
-      "q": "The Convention on Certain Conventional Weapons (CCW) is associated with discussions on:",
+      "q": "Which Article of the Indian Constitution deals with the constitutional amendment procedure?",
       "options": [
-        "Climate finance",
-        "Autonomous weapons",
-        "International trade",
-        "Nuclear energy"
-      ],
-      "answer_index": 1,
-      "explanation": "Talks on lethal autonomous weapons are held under the CCW."
-    },
-    {
-      "q": "The Strait of Hormuz connects the Persian Gulf with which water body?",
-      "options": [
-        "Red Sea",
-        "Gulf of Oman",
-        "Mediterranean Sea",
-        "Black Sea"
-      ],
-      "answer_index": 1,
-      "explanation": "It links the Persian Gulf to the Gulf of Oman and the Arabian Sea."
-    },
-    {
-      "q": "Defence Minister Rajnath Singh inaugurated a drone hub at which institution, according to today's news?",
-      "options": [
-        "IIT Delhi",
-        "IIT Madras",
-        "IIT Kanpur",
-        "IIT Bombay"
+        "Article 14",
+        "Article 21",
+        "Article 368",
+        "Article 356"
       ],
       "answer_index": 2,
-      "explanation": "The National Military Drone Technology Hub opened at IIT Kanpur on 13 December."
+      "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments."
     },
     {
-      "q": "The President of Sri Lanka mentioned as the chief guest for India's Republic Day is:",
+      "q": "Who has the authority to change the name of a state in India?",
       "options": [
-        "Ranil Wickremesinghe",
-        "Anura Kumara Dissanayake",
-        "Gotabaya Rajapaksa",
-        "Maithripala Sirisena"
+        "State Governor",
+        "President only",
+        "Parliament",
+        "Supreme Court"
       ],
-      "answer_index": 1,
-      "explanation": "He is the chief guest for Republic Day 2027."
+      "answer_index": 2,
+      "explanation": "Parliament can change a state's name by law under Article 3 of the Constitution."
     },
     {
-      "q": "PTERV1, mentioned in a science report, is an ancient:",
+      "q": "In which year was the Reserve Bank of India (RBI) nationalized?",
       "options": [
-        "Bacterium",
-        "Retrovirus",
-        "Fungus",
-        "Algal species"
+        "1935",
+        "1947",
+        "1949",
+        "1950"
+      ],
+      "answer_index": 2,
+      "explanation": "The Reserve Bank of India was nationalized on 1 January 1949."
+    },
+    {
+      "q": "Which institution decides the Repo Rate in India?",
+      "options": [
+        "SEBI",
+        "Monetary Policy Committee (MPC)",
+        "NITI Aayog",
+        "Finance Commission"
       ],
       "answer_index": 1,
-      "explanation": "PTERV1 is an ancient retrovirus found in chimpanzee and gorilla genomes."
-    }
-  ],
-  "caption": "🧠 Today's Current Affairs Quiz! How many did you get right? Comment your score 👇",
-  "hashtags": [
-    "#CurrentAffairs",
-    "#DailyQuiz",
-    "#GK",
-    "#TheHindu",
-    "#APPSC",
-    "#TSPSC",
-    "#UPSC"
-  ]
-}
+      "explanation": "The RBI's Monetary Policy Committee decides the policy repo rate."
+    },
+    {
+      "q": "According to the news dated December 4, 2026, what was the Repo Rate?",
+      "options": [
+        "4.5%",
+        "5%",
+        "5.5%",
+        "6%"
+      ],
+      "answer_index": 3,
+      "explanation": "The answer key supplied with this quiz gives the repo rate as 6%."
+    },
+    {
+      "q": "What are the natural hosts of the Nipah virus?",
+      "options": [
+        "Mosquitoes",
+        "Fruit Bats",
+        "Dogs",
+        "Fish"
+      ],
+      "answer_index": 1,
+      "explanation": "Fruit bats of the Pteropus genus are natural hosts of the Nipah virus."
+    },
+    {
+      "q": "In which state is the Alang Ship Recycling Yard located?",
+      "options": [
+        "Gujarat",
+        "Kerala",
+        "Odisha",
