@@ -1,0 +1,31 @@
+{
+  "question_number": 2,
+  "search_queries": [
+    "Farakka Barrage",
+    "Farakka Dam Ganges",
+    "Farakka Barrage river"
+  ],
+  "google_images_search_links": [
+    {
+      "query": "Farakka Barrage",
+      "url": "https://www.google.com/search?tbm=isch&q=Farakka+Barrage"
+    },
+    {
+      "query": "Farakka Dam Ganges",
+      "url": "https://www.google.com/search?tbm=isch&q=Farakka+Dam+Ganges"
+    },
+    {
+      "query": "Farakka Barrage river",
+      "url": "https://www.google.com/search?tbm=isch&q=Farakka+Barrage+river"
+    }
+  ],
+  "relevance_score": 0.666,
+  "commons_title": "File:Highway on Farakka Barrage, a barrage in Farakka, West Bengal 02.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_02.jpg",
+  "original_file_url": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_02.jpg",
+  "artist": "Pinakpani",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Road on Farakka Barrage across the Padma river located in Farakka, Murshidabad district"
+}
