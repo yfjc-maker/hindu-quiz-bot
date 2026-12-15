@@ -20,7 +20,25 @@
         "Uttar Pradesh"
       ],
       "answer_index": 1,
-      "explanation": "The Farakka Barrage is located in West Bengal."
+      "explanation": "The Farakka Barrage is located in West Bengal.",
+      "visual_source": {
+        "question_number": 2,
+        "search_terms": [
+          "Farakka",
+          "Barrage",
+          "Ganges",
+          "river"
+        ],
+        "relevance_score": 0.58,
+        "commons_title": "File:Ganga river (2).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ganga_river_(2).jpg",
+        "original_file_url": "https://commons.wikimedia.org/wiki/File:Ganga_river_(2).jpg",
+        "artist": "Debmalyap",
+        "credit": "Own work",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "description": "The Ganga near farakka barrage,murshidabad."
+      }
     },
     {
       "q": "Which Article of the Indian Constitution deals with the constitutional amendment procedure?",
@@ -31,7 +49,25 @@
         "Article 356"
       ],
       "answer_index": 2,
-      "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments."
+      "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments.",
+      "visual_source": {
+        "question_number": 3,
+        "search_terms": [
+          "Constitution",
+          "India",
+          "Parliament",
+          "building"
+        ],
+        "relevance_score": 0.975,
+        "commons_title": "File:The Prime Minister, Shri Narendra Modi releasing the updated version of the Constitution of India, at Parliament House Annexe, in New Delhi.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_releasing_the_updated_version_of_the_Constitution_of_India,_at_Parliament_House_Annexe,_in_New_Delhi.jpg",
+        "original_file_url": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_releasing_the_updated_version_of_the_Constitution_of_India,_at_Parliament_House_Annexe,_in_New_Delhi.jpg",
+        "artist": "Prime Minister's Office",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 93890 and CNR 90519. ( direct link ) This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . العربية ∙ বাংলা ∙ Deutsch ∙ English ∙ हिन्दी ∙ 日本語 ∙ македонски ∙ മലയാളം ∙ polski ∙ தமிழ் ∙ ತುಳು ∙ 中文 ∙ 中文（简体） ∙ 中文（繁體） ∙ +/−",
+        "license": "GODL-India",
+        "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+        "description": "The Prime Minister, Shri Narendra Modi releasing the updated version of the Constitution of India, at Parliament House Annexe, in New Delhi on November 25, 2016. The Speaker, Lok Sabha, Smt. Sumitra Mahajan and the Deputy Chairman, Rajya Sabha, Shri P.J. Kurien are also seen."
+      }
     }
   ],
   "content_type": "Daily Quiz",
@@ -43,7 +79,6 @@
       "question_start": 1,
       "question_end": 3,
       "slides": [
-        "part01_cover.jpg",
         "part01_q001.jpg",
         "part01_q002.jpg",
         "part01_q003.jpg",
