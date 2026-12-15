@@ -1,0 +1,115 @@
+{
+  "questions": [
+    {
+      "q": "India recently concluded CEPA negotiations with which country?",
+      "options": [
+        "Australia",
+        "Canada",
+        "Japan",
+        "France"
+      ],
+      "answer_index": 1,
+      "explanation": "India and Canada concluded CEPA negotiations on 12 December 2026."
+    },
+    {
+      "q": "The 2026 G20 Leaders' Summit mentioned in today's news is being held in which city?",
+      "options": [
+        "New Delhi",
+        "Rio de Janeiro",
+        "Miami",
+        "Rome"
+      ],
+      "answer_index": 2,
+      "explanation": "The summit is being held in Miami on 14-15 December."
+    },
+    {
+      "q": "Article 21 of the Indian Constitution deals with:",
+      "options": [
+        "Right to Equality",
+        "Right to Life and Personal Liberty",
+        "Freedom of Religion",
+        "Right to Constitutional Remedies"
+      ],
+      "answer_index": 1,
+      "explanation": "Article 21 protects life and personal liberty."
+    },
+    {
+      "q": "The Convention on Certain Conventional Weapons (CCW) is associated with discussions on:",
+      "options": [
+        "Climate finance",
+        "Autonomous weapons",
+        "International trade",
+        "Nuclear energy"
+      ],
+      "answer_index": 1,
+      "explanation": "Talks on lethal autonomous weapons are held under the CCW."
+    },
+    {
+      "q": "The Strait of Hormuz connects the Persian Gulf with which water body?",
+      "options": [
+        "Red Sea",
+        "Gulf of Oman",
+        "Mediterranean Sea",
+        "Black Sea"
+      ],
+      "answer_index": 1,
+      "explanation": "It links the Persian Gulf to the Gulf of Oman and the Arabian Sea."
+    },
+    {
+      "q": "Defence Minister Rajnath Singh inaugurated a drone hub at which institution, according to today's news?",
+      "options": [
+        "IIT Delhi",
+        "IIT Madras",
+        "IIT Kanpur",
+        "IIT Bombay"
+      ],
+      "answer_index": 2,
+      "explanation": "The National Military Drone Technology Hub opened at IIT Kanpur on 13 December."
+    },
+    {
+      "q": "The President of Sri Lanka mentioned as the chief guest for India's Republic Day is:",
+      "options": [
+        "Ranil Wickremesinghe",
+        "Anura Kumara Dissanayake",
+        "Gotabaya Rajapaksa",
+        "Maithripala Sirisena"
+      ],
+      "answer_index": 1,
+      "explanation": "He is the chief guest for Republic Day 2027."
+    },
+    {
+      "q": "PTERV1, mentioned in a science report, is an ancient:",
+      "options": [
+        "Bacterium",
+        "Retrovirus",
+        "Fungus",
+        "Algal species"
+      ],
+      "answer_index": 1,
+      "explanation": "PTERV1 is an ancient retrovirus found in chimpanzee and gorilla genomes."
+    }
+  ],
+  "caption": "🧠 Today's Current Affairs Quiz! How many did you get right? Comment your score 👇",
+  "hashtags": [
+    "#CurrentAffairs",
+    "#DailyQuiz",
+    "#GK",
+    "#TheHindu",
+    "#APPSC",
+    "#TSPSC",
+    "#UPSC"
+  ],
+  "slides": [
+    "cover.png",
+    "q1.png",
+    "q2.png",
+    "q3.png",
+    "q4.png",
+    "q5.png",
+    "q6.png",
+    "q7.png",
+    "q8.png",
+    "answers.png"
+  ],
+  "date": "2026-12-15"
+}
