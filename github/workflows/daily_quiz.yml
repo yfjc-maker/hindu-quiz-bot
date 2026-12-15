@@ -1,1 +1,56 @@
 
+name: Daily GK Dose - Instagram Only
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 IST daily
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-quiz
+  cancel-in-progress: false
+
+jobs:
+  quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Telugu fonts and text shaping libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core fonts-dejavu-core libraqm0 libfribidi0
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate quiz slides from today's user-supplied JSON
+        run: python quiz_bot.py generate
+
+      - name: Commit slides for public Instagram image URLs
+        run: |
+          git config user.name "quiz-bot"
+          git config user.email "quiz-bot@users.noreply.github.com"
+          git add public_images
+          git commit -m "Daily GK Dose slides $(date -u +%F)" || echo "Nothing to commit"
+          git push
+
+      - name: Wait for GitHub raw images to become available
+        run: sleep 45
+
+      - name: Publish to Instagram and add answer-key comment
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python quiz_bot.py post
+
+      # Facebook publishing is intentionally disabled for now.
+      # To restore later, re-enable the Facebook function/call in quiz_bot.py
+      # and add FB_PAGE_ID / FB_PAGE_TOKEN environment variables here.
