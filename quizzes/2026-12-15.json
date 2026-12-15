@@ -76,17 +76,6 @@
       ],
       "answer_index": 3,
       "explanation": "The answer key supplied with this quiz gives the repo rate as 6%."
-    },
-    {
-      "q": "What are the natural hosts of the Nipah virus?",
-      "options": [
-        "Mosquitoes",
-        "Fruit Bats",
-        "Dogs",
-        "Fish"
-      ],
-      "answer_index": 1,
-      "explanation": "Fruit bats of the Pteropus genus are natural hosts of the Nipah virus."
     }
   ]
 }
