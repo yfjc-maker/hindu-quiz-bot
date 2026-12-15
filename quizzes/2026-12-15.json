@@ -1,3 +1,35 @@
+{
+  "questions": [
+    {
+      "q": "In which year was the Ganga Water Treaty signed between India and Bangladesh?",
+      "options": [
+        "1972",
+        "1985",
+        "1996",
+        "2001"
+      ],
+      "answer_index": 2,
+      "explanation": "The India–Bangladesh Ganga Water Treaty was signed in 1996."
+    },
+    {
+      "q": "In which state is the Farakka Barrage located?",
+      "options": [
+        "Bihar",
+        "West Bengal",
+        "Assam",
+        "Uttar Pradesh"
+      ],
+      "answer_index": 1,
+      "explanation": "The Farakka Barrage is located in West Bengal."
+    },
+    {
+      "q": "Which Article of the Indian Constitution deals with the constitutional amendment procedure?",
+      "options": [
+        "Article 14",
+        "Article 21",
+        "Article 368",
+        "Article 356"
+      ],
       "answer_index": 2,
       "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments."
     },
