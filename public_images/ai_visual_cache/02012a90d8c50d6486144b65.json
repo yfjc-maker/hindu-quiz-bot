@@ -1,0 +1,11 @@
+{
+  "question_number": 1,
+  "source_type": "AI-generated",
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "style": "ultra-realistic photography / editorial documentary",
+  "prompt": "Create one ultra-realistic editorial photograph for an educational current-affairs quiz. Main subject and scene: In which year was the Ganga Water Treaty signed between India and Bangladesh?. Context/category: General Knowledge. Depict only factual, recognizable visual elements directly relevant to this subject. Use authentic real-world photographic aesthetics: professional DSLR photo, natural lighting, realistic materials and proportions, documentary/news photography composition, crisp detail, subtle cinematic depth, believable environment. Compose for a vertical 2:3 image that will be cropped into a small right-side panel; keep the main subject centered and clearly visible, with some breathing room around it. Do not include any text, letters, numbers, captions, logos, watermarks, UI, borders, question wording, answer choices, or answer clues. Do not invent official seals or exact document text. For flags, use correct flag designs. For real locations or buildings, represent their recognizable architecture accurately. Avoid unrelated decorative objects.",
+  "cache_key": "02012a90d8c50d6486144b65",
+  "created_at": "2026-12-15T18:17:32.804514+00:00",
+  "note": "AI-generated illustrative visual; not a real news photograph."
+}
