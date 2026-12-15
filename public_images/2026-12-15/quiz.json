@@ -32,50 +32,6 @@
       ],
       "answer_index": 2,
       "explanation": "Article 368 of the Constitution provides the procedure for constitutional amendments."
-    },
-    {
-      "q": "Who has the authority to change the name of a state in India?",
-      "options": [
-        "State Governor",
-        "President only",
-        "Parliament",
-        "Supreme Court"
-      ],
-      "answer_index": 2,
-      "explanation": "Parliament can change a state's name by law under Article 3 of the Constitution."
-    },
-    {
-      "q": "In which year was the Reserve Bank of India (RBI) nationalized?",
-      "options": [
-        "1935",
-        "1947",
-        "1949",
-        "1950"
-      ],
-      "answer_index": 2,
-      "explanation": "The Reserve Bank of India was nationalized on 1 January 1949."
-    },
-    {
-      "q": "Which institution decides the Repo Rate in India?",
-      "options": [
-        "SEBI",
-        "Monetary Policy Committee (MPC)",
-        "NITI Aayog",
-        "Finance Commission"
-      ],
-      "answer_index": 1,
-      "explanation": "The RBI's Monetary Policy Committee decides the policy repo rate."
-    },
-    {
-      "q": "According to the news dated December 4, 2026, what was the Repo Rate?",
-      "options": [
-        "4.5%",
-        "5%",
-        "5.5%",
-        "6%"
-      ],
-      "answer_index": 3,
-      "explanation": "The answer key supplied with this quiz gives the repo rate as 6%."
     }
   ],
   "content_type": "Daily Quiz",
@@ -85,16 +41,12 @@
     {
       "part": 1,
       "question_start": 1,
-      "question_end": 7,
+      "question_end": 3,
       "slides": [
         "part01_cover.jpg",
         "part01_q001.jpg",
         "part01_q002.jpg",
         "part01_q003.jpg",
-        "part01_q004.jpg",
-        "part01_q005.jpg",
-        "part01_q006.jpg",
-        "part01_q007.jpg",
         "part01_answers.jpg"
       ]
     }
