@@ -1,6 +1,6 @@
 
 
-name: Daily GK Dose - Instagram Only
+name: Daily Telugu Quiz - Instagram + Facebook
 
 on:
   schedule:
@@ -56,10 +56,9 @@ jobs:
       - name: Wait for GitHub raw images to become available
         run: sleep 45
 
-      - name: Publish to Instagram and add answer-key comment
+      - name: Publish quiz to Instagram and Facebook
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python quiz_bot.py post
-
-      # Facebook publishing is intentionally disabled for now.
