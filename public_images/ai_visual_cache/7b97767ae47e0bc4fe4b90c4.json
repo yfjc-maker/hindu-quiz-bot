@@ -1,0 +1,11 @@
+{
+  "question_number": 14,
+  "source_type": "AI-generated",
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "style": "ultra-realistic photography / editorial documentary",
+  "prompt": "Create one ultra-realistic editorial photograph for an educational current-affairs quiz. Main subject and scene: In which year was SAARC established?. Context/category: General Knowledge. Depict only factual, recognizable visual elements directly relevant to this subject. Use authentic real-world photographic aesthetics: professional DSLR photo, natural lighting, realistic materials and proportions, documentary/news photography composition, crisp detail, subtle cinematic depth, believable environment. Compose for a vertical 2:3 image that will be cropped into a small right-side panel; keep the main subject centered and clearly visible, with some breathing room around it. ABSOLUTE REQUIREMENT: the image must contain ZERO visible writing or typography. No text of any language or script, no letters, no digits, no words, no pseudo-letters, no typographic shapes, no captions, no subtitles, no logos, no watermarks, no UI, no labels, no signs, no signboards, no banners, no posters, no readable plaques, no screens, no papers, no books, no packaging, and no license plates. Do not render the question or any answer choices inside the photograph. If the real-world scene normally contains writing, show that surface blank, turned away, out of frame, or naturally blurred; prioritize a clean photograph with no glyph-like marks. Do not invent official seals or document text. For flags, show only the flag's authentic colors and symbols without adding words or lettering. For real locations or buildings, represent their recognizable architecture accurately. Avoid unrelated decorative objects.",
+  "cache_key": "7b97767ae47e0bc4fe4b90c4",
+  "created_at": "2026-12-17T17:37:22.556708+00:00",
+  "note": "AI-generated illustrative visual; not a real news photograph."
+}
