@@ -1,0 +1,213 @@
+{
+  "questions": [
+    {
+      "q": "Where was the India–EU Free Trade Agreement (FTA) signed?",
+      "options": [
+        "Paris",
+        "Brussels",
+        "Berlin",
+        "Rome"
+      ],
+      "answer_index": 1,
+      "explanation": "The India–EU FTA was signed in Brussels."
+    },
+    {
+      "q": "Where is the headquarters of the European Union located?",
+      "options": [
+        "London",
+        "Brussels",
+        "Madrid",
+        "Vienna"
+      ],
+      "answer_index": 1,
+      "explanation": "Brussels, Belgium, is the headquarters of the European Union."
+    },
+    {
+      "q": "Horizon Europe is associated with which field?",
+      "options": [
+        "Defence",
+        "Research and Innovation",
+        "Agriculture",
+        "Tourism"
+      ],
+      "answer_index": 1,
+      "explanation": "Horizon Europe is the European Union’s Research and Innovation programme."
+    },
+    {
+      "q": "What is the full form of CBAM?",
+      "options": [
+        "Carbon Border Adjustment Mechanism",
+        "Climate Border Action Mission",
+        "Carbon Business Assessment Model",
+        "Climate Balance Adjustment Method"
+      ],
+      "answer_index": 0,
+      "explanation": "CBAM stands for Carbon Border Adjustment Mechanism."
+    },
+    {
+      "q": "What is the currency of the United States?",
+      "options": [
+        "Euro",
+        "Pound",
+        "US Dollar",
+        "Yen"
+      ],
+      "answer_index": 2,
+      "explanation": "The currency of the United States is the US Dollar."
+    },
+    {
+      "q": "In which year was the G20 established?",
+      "options": [
+        "1985",
+        "1991",
+        "1999",
+        "2008"
+      ],
+      "answer_index": 2,
+      "explanation": "The G20 was established in 1999."
+    },
+    {
+      "q": "In which year did the African Union become a member of the G20?",
+      "options": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "answer_index": 3,
+      "explanation": "The African Union became a member of the G20 in 2023."
+    },
+    {
+      "q": "Does the G20 have a permanent headquarters?",
+      "options": [
+        "Yes",
+        "No",
+        "It is in New Delhi",
+        "It is in Brussels"
+      ],
+      "answer_index": 1,
+      "explanation": "The G20 does not have a permanent headquarters."
+    },
+    {
+      "q": "Gaganyaan is associated with which organisation?",
+      "options": [
+        "DRDO",
+        "ISRO",
+        "NASA",
+        "HAL"
+      ],
+      "answer_index": 1,
+      "explanation": "Gaganyaan is India’s human spaceflight programme, operated by ISRO."
+    },
+    {
+      "q": "Where is ISRO's headquarters located?",
+      "options": [
+        "Hyderabad",
+        "Mumbai",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "answer_index": 2,
+      "explanation": "ISRO’s headquarters is located in Bengaluru."
+    },
+    {
+      "q": "Where is the Gaganyaan Crew Module designed to land?",
+      "options": [
+        "Desert",
+        "Sea",
+        "Mountain",
+        "Forest"
+      ],
+      "answer_index": 1,
+      "explanation": "The Gaganyaan Crew Module is designed to make a safe sea landing, known as splashdown."
+    },
+    {
+      "q": "What is the RBI Q-SAFE committee associated with?",
+      "options": [
+        "Agriculture",
+        "Post-Quantum Cryptography",
+        "Bank Mergers",
+        "Inflation"
+      ],
+      "answer_index": 1,
+      "explanation": "The RBI Q-SAFE committee recommended the adoption of Post-Quantum Cryptography."
+    },
+    {
+      "q": "Shor's Algorithm is associated with which field?",
+      "options": [
+        "Quantum Computing",
+        "Biotechnology",
+        "Geology",
+        "Astronomy"
+      ],
+      "answer_index": 0,
+      "explanation": "Shor’s Algorithm is associated with quantum computing."
+    },
+    {
+      "q": "In which year was SAARC established?",
+      "options": [
+        "1975",
+        "1980",
+        "1985",
+        "1995"
+      ],
+      "answer_index": 2,
+      "explanation": "SAARC was established in 1985."
+    },
+    {
+      "q": "Where is the SAARC Secretariat located?",
+      "options": [
+        "Dhaka",
+        "Kathmandu",
+        "New Delhi",
+        "Colombo"
+      ],
+      "answer_index": 1,
+      "explanation": "The SAARC Secretariat is located in Kathmandu, Nepal."
+    },
+    {
+      "q": "When is Bhutan's National Day observed?",
+      "options": [
+        "December 15",
+        "December 16",
+        "December 17",
+        "January 1"
+      ],
+      "answer_index": 2,
+      "explanation": "Bhutan observes its National Day on December 17."
+    },
+    {
+      "q": "Who was the first king of Bhutan?",
+      "options": [
+        "Ugyen Wangchuck",
+        "Jigme Dorji",
+        "Jigme Singye",
+        "Jigme Khesar"
+      ],
+      "answer_index": 0,
+      "explanation": "Ugyen Wangchuck became Bhutan’s first king in 1907."
+    },
+    {
+      "q": "When is Vijay Diwas observed in India?",
+      "options": [
+        "December 14",
+        "December 16",
+        "January 26",
+        "August 15"
+      ],
+      "answer_index": 1,
+      "explanation": "India observes Vijay Diwas on December 16."
+    },
+    {
+      "q": "In which year was Project Tiger launched?",
+      "options": [
+        "1969",
+        "1971",
+        "1973",
+        "1980"
+      ],
+      "answer_index": 2,
+      "explanation": "Project Tiger was launched in 1973."
+    }
+  ]
+}
